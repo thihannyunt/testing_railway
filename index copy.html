@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Transit Map with Click Coordinates</title>
+<style>
+  #map-container {
+    position: relative;
+    display: inline-block;
+  }
+  #map-container img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .marker {
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    background: red;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none; /* so click passes through marker */
+  }
+</style>
+</head>
+<body>
+
+<div id="map-container">
+  <img src="transit_map.png" alt="Transit Map" id="base-map">
+</div>
+
+<script>
+  const mapContainer = document.getElementById("map-container");
+  const baseMap = document.getElementById("base-map");
+
+  baseMap.addEventListener("click", function (e) {
+    const rect = baseMap.getBoundingClientRect();
+    
+    // Calculate click position relative to image
+    const x = e.clientX - rect.left;
+    const y = e.clientY - rect.top;
+
+    // Convert to percentage (for responsive positioning)
+    const leftPercent = (x / rect.width) * 100;
+    const topPercent = (y / rect.height) * 100;
+
+    // Show alert with coordinates
+    alert("Top: " + topPercent.toFixed(2) + "%, Left: " + leftPercent.toFixed(2) + "%");
+
+    // (Optional) Place a marker at that position
+    const marker = document.createElement("div");
+    marker.classList.add("marker");
+    marker.style.top = topPercent + "%";
+    marker.style.left = leftPercent + "%";
+    mapContainer.appendChild(marker);
+  });
+</script>
+
+</body>
+</html>

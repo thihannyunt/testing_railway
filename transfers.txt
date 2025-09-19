@@ -1,0 +1,7 @@
+from_stop_id,to_stop_id,transfer_type,min_transfer_time
+32,321,2,60
+321,32,2,60
+5413,PK14,2,120
+PK14,5413,2,120
+PK16,13831,2,180
+13831,PK16,2,180

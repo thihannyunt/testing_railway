@@ -1,0 +1,154 @@
+route_id,agency_id,route_short_name,route_long_name,route_desc,route_type,route_color
+1,BTSC,Sukhumvit,สายสขุมวิท (สายสีเขียวอ่อน);Sukhumvit (Light green Line),รถไฟฟ้าบีทีเอส สุขุมวิท (สีเขียวอ่อน);Bangkok mass Transit System light green Line,0,65B724
+2,BTSC,Silom,สายสีลม (สายสีเขียวแก่);Silom (Dark green Line),รถไฟฟ้าบีทีเอส สายสีลม (สีเขียวแก่);Bangkok mass Transit System Dark green Line,0,246B5B
+3,BEM,Blue,สายเฉลิมรัชมงคล (สีน้ำเงิน);Blue Line,รถไฟฟ้ามหานคร สายเฉลิมรัชมงคล (สีน้ำเงิน);Mass Rapid Transit Blue line,1,1964B7
+4,BEM,Purple,สายฉลองรัชธรรม (สีม่วง);Purple Line,รถไฟฟ้ามหานคร สายฉลองรัชธรรม (สีม่วง);Mass Rapid Transit Purple line,1,660066
+5,SRTET,ARL,รถไฟฟ้าเชื่อมต่อท่าอากาศยาน;Airport Rail Link,รถไฟฟ้าเชื่อมต่อท่าอากาศยาน รถไฟฟ้าเชื่อมต่อท่าอากาศยาน;Airport Rail Link Airport Rail Link,2,E32020
+6,SRT,102,เชียงใหม่ - กรุงเทพ;Chiang Mai - Bangkok,รถไฟแห่งประเทศไทย รถเร็ว ชั้น 3;State Railway of Thailand Rapid 3,2,B22222
+7,SRT,105,กรุงเทพ - ศิลาอาสน์;Bangkok - Sila At,รถไฟแห่งประเทศไทย รถเร็ว ชั้น 3;State Railway of Thailand Rapid 3,2,B22222
+8,SRT,106,ศิลาอาสน์ - กรุงเทพ;Sila At - Bangkok,รถไฟแห่งประเทศไทย รถเร็ว ชั้น 3;State Railway of Thailand Rapid 3,2,B22222
+9,SRT,107,กรุงเทพ - เด่นชัย;Bangkok - Den Chai,รถไฟแห่งประเทศไทย รถเร็ว ชั้น 3;State Railway of Thailand Rapid 3,2,B22222
+10,SRT,108,เด่นชัย - กรุงเทพ;Den Chai - Bangkok,รถไฟแห่งประเทศไทย รถเร็ว ชั้น 3;State Railway of Thailand Rapid 3,2,B22222
+11,SRT,109,กรุงเทพ - เชียงใหม่;Bangkok - Chiang Mai,รถไฟแห่งประเทศไทย รถเร็ว ชั้น 3;State Railway of Thailand Rapid 3,2,B22222
+12,SRT,111,กรุงเทพ - เด่นชัย;Bangkok - Den Chai,รถไฟแห่งประเทศไทย รถเร็ว ชั้น 3;State Railway of Thailand Rapid 3,2,B22222
+13,SRT,112,เด่นชัย - กรุงเทพ;Den Chai - Bangkok,รถไฟแห่งประเทศไทย รถเร็ว ชั้น 3;State Railway of Thailand Rapid 3,2,B22222
+14,SRT,133,กรุงเทพ - หนองคาย;Bangkok - Nong Khai,รถไฟแห่งประเทศไทย รถเร็ว ชั้น 3;State Railway of Thailand Rapid 3,2,B22222
+15,SRT,134,หนองคาย - กรุงเทพ;Nong Khai - Bangkok,รถไฟแห่งประเทศไทย รถเร็ว ชั้น 3;State Railway of Thailand Rapid 3,2,B22222
+16,SRT,135,กรุงเทพ - อุบลราชธานี;Bangkok - Ubon Ratchathani,รถไฟแห่งประเทศไทย รถเร็ว ชั้น 3;State Railway of Thailand Rapid 3,2,B22222
+17,SRT,136,อุบลราชธานี - กรุงเทพ;Ubon Ratchathani - Bangkok,รถไฟแห่งประเทศไทย รถเร็ว ชั้น 3;State Railway of Thailand Rapid 3,2,B22222
+18,SRT,139,กรุงเทพ - อุบลราชธานี;Bangkok - Ubon Ratchathani,รถไฟแห่งประเทศไทย รถเร็ว ชั้น 3;State Railway of Thailand Rapid 3,2,B22222
+19,SRT,140,อุบลราชธานี - กรุงเทพ;Ubon Ratchathani - Bangkok,รถไฟแห่งประเทศไทย รถเร็ว ชั้น 3;State Railway of Thailand Rapid 3,2,B22222
+20,SRT,141,กรุงเทพ - อุบลราชธานี;Bangkok - Ubon Ratchathani,รถไฟแห่งประเทศไทย รถเร็ว ชั้น 3;State Railway of Thailand Rapid 3,2,B22222
+21,SRT,142,อุบลราชธานี - กรุงเทพ;Ubon Ratchathani - Bangkok,รถไฟแห่งประเทศไทย รถเร็ว ชั้น 3;State Railway of Thailand Rapid 3,2,B22222
+22,SRT,145,กรุงเทพ - อุบลราชธานี;Bangkok - Ubon Ratchathani,รถไฟแห่งประเทศไทย รถเร็ว ชั้น 3;State Railway of Thailand Rapid 3,2,B22222
+23,SRT,146,อุบลราชธานี - กรุงเทพ;Ubon Ratchathani - Bangkok,รถไฟแห่งประเทศไทย รถเร็ว ชั้น 3;State Railway of Thailand Rapid 3,2,B22222
+24,SRT,167,กรุงเทพ - กันตัง;Bangkok - Kantang,รถไฟแห่งประเทศไทย รถเร็ว ชั้น 3;State Railway of Thailand Rapid 3,2,B22222
+25,SRT,168,กันตัง - กรุงเทพ;Kantang - Bangkok,รถไฟแห่งประเทศไทย รถเร็ว ชั้น 3;State Railway of Thailand Rapid 3,2,B22222
+26,SRT,169,กรุงเทพ - ยะลา;Bangkok - Yala,รถไฟแห่งประเทศไทย รถเร็ว ชั้น 3;State Railway of Thailand Rapid 3,2,B22222
+27,SRT,170,ยะลา - กรุงเทพ;Yala - Bangkok,รถไฟแห่งประเทศไทย รถเร็ว ชั้น 3;State Railway of Thailand Rapid 3,2,B22222
+28,SRT,171,กรุงเทพ - สุไหงโก-ลก;Bangkok - Sungai Kolok,รถไฟแห่งประเทศไทย รถเร็ว ชั้น 3;State Railway of Thailand Rapid 3,2,B22222
+29,SRT,172,สุไหงโก-ลก - กรุงเทพ;Sungai Kolok - Bangkok,รถไฟแห่งประเทศไทย รถเร็ว ชั้น 3;State Railway of Thailand Rapid 3,2,B22222
+30,SRT,173,กรุงเทพ - นครศรีธรรมราช;Bangkok - Nakhon Si Thammarat,รถไฟแห่งประเทศไทย รถเร็ว ชั้น 3;State Railway of Thailand Rapid 3,2,B22222
+31,SRT,174,นครศรีธรรมราช - กรุงเทพ;Nakhon Si Thammarat - Bangkok,รถไฟแห่งประเทศไทย รถเร็ว ชั้น 3;State Railway of Thailand Rapid 3,2,B22222
+34,SRT,201,กรุงเทพ - พิษณุโลก;Bangkok - Phitsanulok,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+35,SRT,202,พิษณุโลก - กรุงเทพ;Phitsanulok - Bangkok,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+36,SRT,207,กรุงเทพ - นครสวรรค์;Bangkok - Nakhon Sawan,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+37,SRT,208,นครสวรรค์ - กรุงเทพ;Nakhon Sawan - Bangkok,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+38,SRT,209,กรุงเทพ - บ้านตาคลี;Bangkok - Ban Takhli,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+39,SRT,210,บ้านตาคลี - กรุงเทพ;Ban Takhli - Bangkok,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+40,SRT,211,กรุงเทพ - ตะพานหิน;Bangkok - Taphan Hin,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+41,SRT,212,ตะพานหิน - กรุงเทพ;Taphan Hin - Bangkok,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+42,SRT,233,กรุงเทพ - สุรินทร์;Bangkok - Surin,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+43,SRT,234,สุรินทร์ - กรุงเทพ;Surin - Bangkok,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+44,SRT,251,ธนบุรี - ประจวบคีรีขันธ์;Thon Buri - Prachuap Khiri Khan,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+45,SRT,252,ประจวบคีรีขันธ์ - ธนบุรี;Prachuap Khiri Khan - Thon Buri,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+46,SRT,254,หลังสวน - ธนบุรี;Lang Suan - Thon Buri,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+47,SRT,255,ธนบุรี - หลังสวน;Thon Buri - Lang Suan,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+48,SRT,257,ธนบุรี - น้ำตก;Thon Buri - Nam Tok,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+49,SRT,258,น้ำตก - ธนบุรี;Nam Tok - Thon Buri,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+50,SRT,259,ธนบุรี - น้ำตก;Thon Buri - Nam Tok,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+51,SRT,260,น้ำตก - ธนบุรี;Nam Tok - Thon Buri,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+52,SRT,261,กรุงเทพ - หัวหิน;Bangkok - Hua Hin,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+53,SRT,262,หัวหิน - กรุงเทพ;Hua Hin - Bangkok,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+54,SRT,275,กรุงเทพ - อรัญประเทศ;Bangkok - Aranyaprathet,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+55,SRT,276,อรัญประเทศ - กรุงเทพ;Aranyaprathet - Bangkok,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+56,SRT,277,กรุงเทพ - กบินทร์บุรี;Bangkok - Kabin Buri,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+57,SRT,278,กบินทร์บุรี - กรุงเทพ;Kabin Buri - Bangkok,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+58,SRT,279,กรุงเทพ - อรัญประเทศ;Bangkok - Aranyaprathet,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+59,SRT,280,อรัญประเทศ - กรุงเทพ;Aranyaprathet - Bangkok,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+60,SRT,281,กรุงเทพ - กบินทร์บุรี;Bangkok - Kabin Buri,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+61,SRT,282,กบินทร์บุรี - กรุงเทพ;Kabin Buri - Bangkok,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+62,SRT,283,กรุงเทพ - บ้านพลูตาหลวง;Bangkok - Ban Plu Ta Luang,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+63,SRT,284,บ้านพลูตาหลวง - กรุงเทพ;Ban Plu Ta Luang - Bangkok,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+64,SRT,285,กรุงเทพ - ชุมทางฉะเชิงเทรา;Bangkok - Chachoengsao Junction,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+65,SRT,286,ชุมทางฉะเชิงเทรา - กรุงเทพ;Chachoengsao Junction - Bangkok,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+66,SRT,301,กรุงเทพ - ลพบุรี;Bangkok - Lop Buri,รถไฟแห่งประเทศไทย รถชานเมือง ชั้น 3;State Railway of Thailand City 3,2,B22222
+67,SRT,302,ลพบุรี - กรุงเทพ;Lop Buri - Bangkok,รถไฟแห่งประเทศไทย รถชานเมือง ชั้น 3;State Railway of Thailand City 3,2,B22222
+68,SRT,303,กรุงเทพ - ลพบุรี;Bangkok - Lop Buri,รถไฟแห่งประเทศไทย รถชานเมือง ชั้น 3;State Railway of Thailand City 3,2,B22222
+69,SRT,304,ลพบุรี - กรุงเทพ;Lop Buri - Bangkok,รถไฟแห่งประเทศไทย รถชานเมือง ชั้น 3;State Railway of Thailand City 3,2,B22222
+72,SRT,311,กรุงเทพ - รังสิต;Bangkok - Rangsit,รถไฟแห่งประเทศไทย รถชานเมือง ชั้น 3;State Railway of Thailand City 3,2,B22222
+73,SRT,313,กรุงเทพ - ชุมทางบ้านภาชี;Bangkok - Ban Phachi Junction,รถไฟแห่งประเทศไทย รถชานเมือง ชั้น 3;State Railway of Thailand City 3,2,B22222
+74,SRT,314,ชุมทางบ้านภาชี - กรุงเทพ;Ban Phachi Junction - Bangkok,รถไฟแห่งประเทศไทย รถชานเมือง ชั้น 3;State Railway of Thailand City 3,2,B22222
+77,SRT,317,กรุงเทพ - ลพบุรี;Bangkok - Lop Buri,รถไฟแห่งประเทศไทย รถชานเมือง ชั้น 3;State Railway of Thailand City 3,2,B22222
+78,SRT,318,ลพบุรี - กรุงเทพ;Lop Buri - Bangkok,รถไฟแห่งประเทศไทย รถชานเมือง ชั้น 3;State Railway of Thailand City 3,2,B22222
+79,SRT,339,กรุงเทพ - ชุมทางแก่งคอย;Bangkok - Kaeng Khoi Junction,รถไฟแห่งประเทศไทย รถชานเมือง ชั้น 3;State Railway of Thailand City 3,2,B22222
+80,SRT,340,ชุมทางแก่งคอย - กรุงเทพ;Kaeng Khoi Junction - Bangkok,รถไฟแห่งประเทศไทย รถชานเมือง ชั้น 3;State Railway of Thailand City 3,2,B22222
+81,SRT,341,กรุงเทพ - ชุมทางแก่งคอย;Bangkok - Kaeng Khoi Junction,รถไฟแห่งประเทศไทย รถชานเมือง ชั้น 3;State Railway of Thailand City 3,2,B22222
+82,SRT,342,ชุมทางแก่งคอย - กรุงเทพ;Kaeng Khoi Junction - Bangkok,รถไฟแห่งประเทศไทย รถชานเมือง ชั้น 3;State Railway of Thailand City 3,2,B22222
+83,SRT,351,ธนบุรี - ราชบุรี;Thon Buri - Rachaburi,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+84,SRT,352,ราชบุรี - ธนบุรี;Rachaburi - Thon Buri,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+85,SRT,355,กรุงเทพ - สุพรรณบุรี;Bangkok - Suphan Buri,รถไฟแห่งประเทศไทย รถพิเศษชานเมือง ชั้น 3;State Railway of Thailand Specail City 3,2,B22222
+86,SRT,356,สุพรรณบุรี - กรุงเทพ;Suphan Buri - Bangkok,รถไฟแห่งประเทศไทย รถพิเศษชานเมือง ชั้น 3;State Railway of Thailand Specail City 3,2,B22222
+87,SRT,367,กรุงเทพ - ชุมทางฉะเชิงเทรา;Bangkok - Chachoengsao Junction,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+88,SRT,368,ชุมทางฉะเชิงเทรา - กรุงเทพ;Chachoengsao Junction - Bangkok,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+89,SRT,371,กรุงเทพ - ปราจีนบุรี;Bangkok - Prachin Buri,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+90,SRT,372,ปราจีนบุรี - กรุงเทพ;Prachin Buri - Bangkok,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+91,SRT,376,รังสิต - หัวตะเข้;Rangsit - Hua Takhe,รถไฟแห่งประเทศไทย รถชานเมือง ชั้น 3;State Railway of Thailand City 3,2,B22222
+92,SRT,378,หัวตะเข้ - กรุงเทพ;Hua Takhe - Bangkok,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+93,SRT,379,กรุงเทพ - หัวตะเข้;Bangkok - Hua Takhe,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+94,SRT,380,หัวตะเข้ - กรุงเทพ;Hua Takhe - Bangkok,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+95,SRT,381,กรุงเทพ - ชุมทางฉะเชิงเทรา;Bangkok - Chachoengsao Junction,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+96,SRT,383,กรุงเทพ - ชุมทางฉะเชิงเทรา;Bangkok - Chachoengsao Junction,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+97,SRT,384,ชุมทางฉะเชิงเทรา - กรุงเทพ;Chachoengsao Junction - Bangkok,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+100,SRT,388,ชุมทางฉะเชิงเทรา - กรุงเทพ;Chachoengsao Junction - Bangkok,รถไฟแห่งประเทศไทย รถพิเศษชานเมือง ชั้น 3;State Railway of Thailand Specail City 3,2,B22222
+101,SRT,389,กรุงเทพ - ชุมทางฉะเชิงเทรา;Bangkok - Chachoengsao Junction,รถไฟแห่งประเทศไทย รถพิเศษชานเมือง ชั้น 3;State Railway of Thailand Specail City 3,2,B22222
+102,SRT,390,ชุมทางฉะเชิงเทรา - กรุงเทพ;Chachoengsao Junction - Bangkok,รถไฟแห่งประเทศไทย รถพิเศษชานเมือง ชั้น 3;State Railway of Thailand Specail City 3,2,B22222
+103,SRT,391,กรุงเทพ - ชุมทางฉะเชิงเทรา;Bangkok - Chachoengsao Junction,รถไฟแห่งประเทศไทย รถพิเศษชานเมือง ชั้น 3;State Railway of Thailand Specail City 3,2,B22222
+105,SRT,471,ธนบุรี - ศาลายา;Thon Buri - Sala Ya,รถไฟแห่งประเทศไทย รถพิเศษชานเมือง ชั้น 3;State Railway of Thailand Specail City 3,2,B22222
+106,SRT,472,ศาลายา - ธนบุรี;Sala Ya - Thon Buri,รถไฟแห่งประเทศไทย รถพิเศษชานเมือง ชั้น 3;State Railway of Thailand Specail City 3,2,B22222
+107,SRT,473,ธนบุรี - ศาลายา;Thon Buri - Sala Ya,รถไฟแห่งประเทศไทย รถพิเศษชานเมือง ชั้น 3;State Railway of Thailand Specail City 3,2,B22222
+108,SRT,474,ศาลายา - ธนบุรี;Sala Ya - Thon Buri,รถไฟแห่งประเทศไทย รถพิเศษชานเมือง ชั้น 3;State Railway of Thailand Specail City 3,2,B22222
+109,SRT,475,ธนบุรี - ศาลายา;Thon Buri - Sala Ya,รถไฟแห่งประเทศไทย รถพิเศษชานเมือง ชั้น 3;State Railway of Thailand Specail City 3,2,B22222
+110,SRT,476,ศาลายา - ธนบุรี;Sala Ya - Thon Buri,รถไฟแห่งประเทศไทย รถพิเศษชานเมือง ชั้น 3;State Railway of Thailand Specail City 3,2,B22222
+111,SRT,477,ธนบุรี - ศาลายา;Thon Buri - Sala Ya,รถไฟแห่งประเทศไทย รถพิเศษชานเมือง ชั้น 3;State Railway of Thailand Specail City 3,2,B22222
+112,SRT,478,ศาลายา - ธนบุรี;Sala Ya - Thon Buri,รถไฟแห่งประเทศไทย รถพิเศษชานเมือง ชั้น 3;State Railway of Thailand Specail City 3,2,B22222
+113,SRT,479,ธนบุรี - ศาลายา;Thon Buri - Sala Ya,รถไฟแห่งประเทศไทย รถพิเศษชานเมือง ชั้น 3;State Railway of Thailand Specail City 3,2,B22222
+114,SRT,480,ศาลายา - ธนบุรี;Sala Ya - Thon Buri,รถไฟแห่งประเทศไทย รถพิเศษชานเมือง ชั้น 3;State Railway of Thailand Specail City 3,2,B22222
+213,SRT,4320,มหาชัย - วงเวียนใหญ่;Maha Chai - Wongwian Yai,รถไฟแห่งประเทศไทย รถวงเวียนใหญ่ - มหาชัย (ปรับอากาศ);State Railway of Thailand WongwianYai - MahaChai Line (air condition),2,B22222
+214,SRT,4321,วงเวียนใหญ่ - มหาชัย;Wongwian Yai - Maha Chai,รถไฟแห่งประเทศไทย รถวงเวียนใหญ่ - มหาชัย (ปรับอากาศ);State Railway of Thailand WongwianYai - MahaChai Line (air condition),2,B22222
+215,SRT,4322,มหาชัย - วงเวียนใหญ่;Maha Chai - Wongwian Yai,รถไฟแห่งประเทศไทย รถวงเวียนใหญ่ - มหาชัย (ปรับอากาศ);State Railway of Thailand WongwianYai - MahaChai Line (air condition),2,B22222
+216,SRT,4323,วงเวียนใหญ่ - มหาชัย;Wongwian Yai - Maha Chai,รถไฟแห่งประเทศไทย รถวงเวียนใหญ่ - มหาชัย (ปรับอากาศ);State Railway of Thailand WongwianYai - MahaChai Line (air condition),2,B22222
+217,SRT,4324,มหาชัย - วงเวียนใหญ่;Maha Chai - Wongwian Yai,รถไฟแห่งประเทศไทย รถวงเวียนใหญ่ - มหาชัย (ปรับอากาศ);State Railway of Thailand WongwianYai - MahaChai Line (air condition),2,B22222
+218,SRT,4325,วงเวียนใหญ่ - มหาชัย;Wongwian Yai - Maha Chai,รถไฟแห่งประเทศไทย รถวงเวียนใหญ่ - มหาชัย (ปรับอากาศ);State Railway of Thailand WongwianYai - MahaChai Line (air condition),2,B22222
+219,SRT,4326,มหาชัย - วงเวียนใหญ่;Maha Chai - Wongwian Yai,รถไฟแห่งประเทศไทย รถวงเวียนใหญ่ - มหาชัย (ปรับอากาศ);State Railway of Thailand WongwianYai - MahaChai Line (air condition),2,B22222
+220,SRT,4327,วงเวียนใหญ่ - มหาชัย;Wongwian Yai - Maha Chai,รถไฟแห่งประเทศไทย รถวงเวียนใหญ่ - มหาชัย (ปรับอากาศ);State Railway of Thailand WongwianYai - MahaChai Line (air condition),2,B22222
+221,SRT,4328,มหาชัย - วงเวียนใหญ่;Maha Chai - Wongwian Yai,รถไฟแห่งประเทศไทย รถวงเวียนใหญ่ - มหาชัย (ปรับอากาศ);State Railway of Thailand WongwianYai - MahaChai Line (air condition),2,B22222
+222,SRT,4329,วงเวียนใหญ่ - มหาชัย;Wongwian Yai - Maha Chai,รถไฟแห่งประเทศไทย รถวงเวียนใหญ่ - มหาชัย (ปรับอากาศ);State Railway of Thailand WongwianYai - MahaChai Line (air condition),2,B22222
+223,SRT,4302,มหาชัย - วงเวียนใหญ่;Maha Chai - Wongwian Yai,รถไฟแห่งประเทศไทย รถวงเวียนใหญ่ - มหาชัย;State Railway of Thailand WongwianYai - MahaChai Line,2,B22222
+224,SRT,4303,วงเวียนใหญ่ - มหาชัย;Wongwian Yai - Maha Chai,รถไฟแห่งประเทศไทย รถวงเวียนใหญ่ - มหาชัย;State Railway of Thailand WongwianYai - MahaChai Line,2,B22222
+225,SRT,4304,มหาชัย - วงเวียนใหญ่;Maha Chai - Wongwian Yai,รถไฟแห่งประเทศไทย รถวงเวียนใหญ่ - มหาชัย;State Railway of Thailand WongwianYai - MahaChai Line,2,B22222
+226,SRT,4305,วงเวียนใหญ่ - มหาชัย;Wongwian Yai - Maha Chai,รถไฟแห่งประเทศไทย รถวงเวียนใหญ่ - มหาชัย;State Railway of Thailand WongwianYai - MahaChai Line,2,B22222
+227,SRT,4306,มหาชัย - วงเวียนใหญ่;Maha Chai - Wongwian Yai,รถไฟแห่งประเทศไทย รถวงเวียนใหญ่ - มหาชัย;State Railway of Thailand WongwianYai - MahaChai Line,2,B22222
+228,SRT,4307,วงเวียนใหญ่ - มหาชัย;Wongwian Yai - Maha Chai,รถไฟแห่งประเทศไทย รถวงเวียนใหญ่ - มหาชัย;State Railway of Thailand WongwianYai - MahaChai Line,2,B22222
+229,SRT,4308,มหาชัย - วงเวียนใหญ่;Maha Chai - Wongwian Yai,รถไฟแห่งประเทศไทย รถวงเวียนใหญ่ - มหาชัย;State Railway of Thailand WongwianYai - MahaChai Line,2,B22222
+230,SRT,4309,วงเวียนใหญ่ - มหาชัย;Wongwian Yai - Maha Chai,รถไฟแห่งประเทศไทย รถวงเวียนใหญ่ - มหาชัย;State Railway of Thailand WongwianYai - MahaChai Line,2,B22222
+231,SRT,4310,มหาชัย - วงเวียนใหญ่;Maha Chai - Wongwian Yai,รถไฟแห่งประเทศไทย รถวงเวียนใหญ่ - มหาชัย;State Railway of Thailand WongwianYai - MahaChai Line,2,B22222
+232,SRT,4311,วงเวียนใหญ่ - มหาชัย;Wongwian Yai - Maha Chai,รถไฟแห่งประเทศไทย รถวงเวียนใหญ่ - มหาชัย;State Railway of Thailand WongwianYai - MahaChai Line,2,B22222
+233,SRT,4312,มหาชัย - วงเวียนใหญ่;Maha Chai - Wongwian Yai,รถไฟแห่งประเทศไทย รถวงเวียนใหญ่ - มหาชัย;State Railway of Thailand WongwianYai - MahaChai Line,2,B22222
+234,SRT,4313,วงเวียนใหญ่ - มหาชัย;Wongwian Yai - Maha Chai,รถไฟแห่งประเทศไทย รถวงเวียนใหญ่ - มหาชัย;State Railway of Thailand WongwianYai - MahaChai Line,2,B22222
+235,SRT,4314,มหาชัย - วงเวียนใหญ่;Maha Chai - Wongwian Yai,รถไฟแห่งประเทศไทย รถวงเวียนใหญ่ - มหาชัย;State Railway of Thailand WongwianYai - MahaChai Line,2,B22222
+236,SRT,4315,วงเวียนใหญ่ - มหาชัย;Wongwian Yai - Maha Chai,รถไฟแห่งประเทศไทย รถวงเวียนใหญ่ - มหาชัย;State Railway of Thailand WongwianYai - MahaChai Line,2,B22222
+237,SRT,4316,มหาชัย - วงเวียนใหญ่;Maha Chai - Wongwian Yai,รถไฟแห่งประเทศไทย รถวงเวียนใหญ่ - มหาชัย;State Railway of Thailand WongwianYai - MahaChai Line,2,B22222
+238,SRT,4317,วงเวียนใหญ่ - มหาชัย;Wongwian Yai - Maha Chai,รถไฟแห่งประเทศไทย รถวงเวียนใหญ่ - มหาชัย;State Railway of Thailand WongwianYai - MahaChai Line,2,B22222
+239,SRT,4340,มหาชัย - วงเวียนใหญ่;Maha Chai - Wongwian Yai,รถไฟแห่งประเทศไทย รถวงเวียนใหญ่ - มหาชัย;State Railway of Thailand WongwianYai - MahaChai Line,2,B22222
+240,SRT,4341,วงเวียนใหญ่ - มหาชัย;Wongwian Yai - Maha Chai,รถไฟแห่งประเทศไทย รถวงเวียนใหญ่ - มหาชัย;State Railway of Thailand WongwianYai - MahaChai Line,2,B22222
+241,SRT,4342,มหาชัย - วงเวียนใหญ่;Maha Chai - Wongwian Yai,รถไฟแห่งประเทศไทย รถวงเวียนใหญ่ - มหาชัย;State Railway of Thailand WongwianYai - MahaChai Line,2,B22222
+242,SRT,4343,วงเวียนใหญ่ - มหาชัย;Wongwian Yai - Maha Chai,รถไฟแห่งประเทศไทย รถวงเวียนใหญ่ - มหาชัย;State Railway of Thailand WongwianYai - MahaChai Line,2,B22222
+243,SRT,4344,มหาชัย - วงเวียนใหญ่;Maha Chai - Wongwian Yai,รถไฟแห่งประเทศไทย รถวงเวียนใหญ่ - มหาชัย;State Railway of Thailand WongwianYai - MahaChai Line,2,B22222
+244,SRT,4345,วงเวียนใหญ่ - มหาชัย;Wongwian Yai - Maha Chai,รถไฟแห่งประเทศไทย รถวงเวียนใหญ่ - มหาชัย;State Railway of Thailand WongwianYai - MahaChai Line,2,B22222
+245,SRT,4346,มหาชัย - วงเวียนใหญ่;Maha Chai - Wongwian Yai,รถไฟแห่งประเทศไทย รถวงเวียนใหญ่ - มหาชัย;State Railway of Thailand WongwianYai - MahaChai Line,2,B22222
+246,SRT,4347,วงเวียนใหญ่ - มหาชัย;Wongwian Yai - Maha Chai,รถไฟแห่งประเทศไทย รถวงเวียนใหญ่ - มหาชัย;State Railway of Thailand WongwianYai - MahaChai Line,2,B22222
+247,SRT,4380,แม่กลอง - บ้านแหลม;Mae Klong - Ban Laem,รถไฟแห่งประเทศไทย รถบ้านแหลม - แม่กลอง;State Railway of Thailand BanLaem - MaeKlong Line,2,B22222
+248,SRT,4381,บ้านแหลม - แม่กลอง;Ban Laem - Mae Klong,รถไฟแห่งประเทศไทย รถบ้านแหลม - แม่กลอง;State Railway of Thailand BanLaem - MaeKlong Line,2,B22222
+249,SRT,4382,แม่กลอง - บ้านแหลม;Mae Klong - Ban Laem,รถไฟแห่งประเทศไทย รถบ้านแหลม - แม่กลอง;State Railway of Thailand BanLaem - MaeKlong Line,2,B22222
+250,SRT,4383,บ้านแหลม - แม่กลอง;Ban Laem - Mae Klong,รถไฟแห่งประเทศไทย รถบ้านแหลม - แม่กลอง;State Railway of Thailand BanLaem - MaeKlong Line,2,B22222
+251,SRT,4384,แม่กลอง - บ้านแหลม;Mae Klong - Ban Laem,รถไฟแห่งประเทศไทย รถบ้านแหลม - แม่กลอง;State Railway of Thailand BanLaem - MaeKlong Line,2,B22222
+252,SRT,4385,บ้านแหลม - แม่กลอง;Ban Laem - Mae Klong,รถไฟแห่งประเทศไทย รถบ้านแหลม - แม่กลอง;State Railway of Thailand BanLaem - MaeKlong Line,2,B22222
+253,SRT,4386,แม่กลอง - บ้านแหลม;Mae Klong - Ban Laem,รถไฟแห่งประเทศไทย รถบ้านแหลม - แม่กลอง;State Railway of Thailand BanLaem - MaeKlong Line,2,B22222
+254,SRT,4387,บ้านแหลม - แม่กลอง;Ban Laem - Mae Klong,รถไฟแห่งประเทศไทย รถบ้านแหลม - แม่กลอง;State Railway of Thailand BanLaem - MaeKlong Line,2,B22222
+1074,SRT,997,กรุงเทพ - บ้านพลูตาหลวง;Bangkok - Ban Plu Ta Luang,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+1075,SRT,998,บ้านพลูตาหลวง - กรุงเทพ;Ban Plu Ta Luang - Bangkok,รถไฟแห่งประเทศไทย รถธรรมดา ชั้น 3;State Railway of Thailand Normal 3,2,B22222
+2025,BTSC,Gold,สายสีทอง [สีทอง];Gold Line,รถไฟฟ้าบีทีเอส สายสีทอง [สีทอง];Bangkok mass Transit System Gold Line,0,A3862A
+2026,SRTET,Red,สายสีแดงเข้ม;Dark Red Line,รถไฟฟ้าชานเมือง สายสีแดงเข้ม;State Railway of Thailand Red Line,0,e10506
+2027,SRTET,Red,สายสีแดงอ่อน;Light Red Line,รถไฟฟ้าชานเมือง สายสีแดงอ่อน;State Railway of Thailand Red Line,0,fd5353
+

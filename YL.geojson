@@ -1,0 +1,856 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2025-09-18T19:55:34Z",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6695196331",
+        "monorail": "yes",
+        "name": "มหาดไทย",
+        "name:en": "Mahatthai",
+        "name:th": "มหาดไทย",
+        "operator": "Eastern Bangkok Monorail Company Limited",
+        "public_transport": "stop_position",
+        "railway": "stop",
+        "ref": "YL06"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6231873,
+          13.7783773
+        ]
+      },
+      "id": "node/6695196331"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6695196338",
+        "monorail": "yes",
+        "name": "โชคชัย 4",
+        "name:en": "Chok Chai 4",
+        "name:th": "โชคชัย 4",
+        "operator": "Eastern Bangkok Monorail Company Limited",
+        "public_transport": "stop_position",
+        "railway": "stop",
+        "ref": "YL03"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5944651,
+          13.7944307
+        ]
+      },
+      "id": "node/6695196338"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6703032843",
+        "monorail": "yes",
+        "name": "ศรีแบริ่ง",
+        "name:en": "Si Bearing",
+        "name:th": "ศรีแบริ่ง",
+        "operator": "Eastern Bangkok Monorail Company Limited",
+        "public_transport": "stop_position",
+        "railway": "stop",
+        "ref": "YL19"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6362413,
+          13.6434708
+        ]
+      },
+      "id": "node/6703032843"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6703032848",
+        "monorail": "yes",
+        "name": "ศรีด่าน",
+        "name:en": "Si Dan",
+        "name:th": "ศรีด่าน",
+        "operator": "Eastern Bangkok Monorail Company Limited",
+        "public_transport": "stop_position",
+        "railway": "stop",
+        "ref": "YL20"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6301044,
+          13.6331246
+        ]
+      },
+      "id": "node/6703032848"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6703032849",
+        "monorail": "yes",
+        "name": "สำโรง",
+        "name:en": "Samrong",
+        "name:th": "สำโรง",
+        "operator": "Eastern Bangkok Monorail Company Limited",
+        "public_transport": "stop_position",
+        "railway": "stop",
+        "ref": "YL23"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5966162,
+          13.6450441
+        ]
+      },
+      "id": "node/6703032849"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6703032861",
+        "monorail": "yes",
+        "name": "ศรีเทพา",
+        "name:en": "Si Thepha",
+        "name:th": "ศรีเทพา",
+        "operator": "Eastern Bangkok Monorail Company Limited",
+        "public_transport": "stop_position",
+        "railway": "stop",
+        "ref": "YL21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.622682,
+          13.6298789
+        ]
+      },
+      "id": "node/6703032861"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7271108084",
+        "monorail": "yes",
+        "name": "ศรีกรีฑา",
+        "name:en": "Si Kritha",
+        "name:th": "ศรีกรีฑา",
+        "operator": "Eastern Bangkok Monorail Company Limited",
+        "public_transport": "stop_position",
+        "railway": "stop",
+        "ref": "YL10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6448116,
+          13.7504328
+        ]
+      },
+      "id": "node/7271108084"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7781234528",
+        "monorail": "yes",
+        "name": "ทิพวัล",
+        "name:en": "Thipphawan",
+        "name:th": "ทิพวัล",
+        "operator": "Eastern Bangkok Monorail Company Limited",
+        "public_transport": "stop_position",
+        "railway": "stop",
+        "ref": "YL22"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6099158,
+          13.636736
+        ]
+      },
+      "id": "node/7781234528"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7781303392",
+        "monorail": "yes",
+        "name": "สำโรง",
+        "name:en": "Samrong",
+        "name:th": "สำโรง",
+        "operator": "Eastern Bangkok Monorail Company Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "YL23",
+        "station": "monorail",
+        "wikidata": "Q29068277",
+        "wikipedia": "th:สถานีสำโรง"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5966038,
+          13.6450158
+        ]
+      },
+      "id": "node/7781303392"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8717828065",
+        "monorail": "yes",
+        "name": "ศรีเอี่ยม",
+        "name:en": "Si Iam",
+        "name:th": "ศรีเอี่ยม",
+        "operator": "Eastern Bangkok Monorail Company Limited",
+        "public_transport": "stop_position",
+        "railway": "stop",
+        "ref": "YL17"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6450811,
+          13.6676635
+        ]
+      },
+      "id": "node/8717828065"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8717828067",
+        "monorail": "yes",
+        "name": "ศรีลาซาล",
+        "name:en": "Si La Salle",
+        "name:th": "ศรีลาซาล",
+        "operator": "Eastern Bangkok Monorail Company Limited",
+        "public_transport": "stop_position",
+        "railway": "stop",
+        "ref": "YL18"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6421358,
+          13.6549576
+        ]
+      },
+      "id": "node/8717828067"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8717841716",
+        "monorail": "yes",
+        "name": "ศรีนครินทร์ 38",
+        "name:en": "Srinagarindra 38",
+        "name:th": "ศรีนครินทร์ 38",
+        "operator": "Eastern Bangkok Monorail Company Limited",
+        "public_transport": "stop_position",
+        "railway": "stop",
+        "ref": "YL14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6464837,
+          13.7011148
+        ]
+      },
+      "id": "node/8717841716"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8717933829",
+        "monorail": "yes",
+        "name": "แยกลำสาลี",
+        "name:en": "Yaek Lam Sali",
+        "name:th": "แยกลำสาลี",
+        "operator": "Eastern Bangkok Monorail Company Limited",
+        "public_transport": "stop_position",
+        "railway": "stop",
+        "ref": "YL09"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6455516,
+          13.7618442
+        ]
+      },
+      "id": "node/8717933829"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8717933831",
+        "monorail": "yes",
+        "name": "บางกะปิ",
+        "name:en": "Bang Kapi",
+        "name:th": "บางกะปิ",
+        "operator": "Eastern Bangkok Monorail Company Limited",
+        "public_transport": "stop_position",
+        "railway": "stop",
+        "ref": "YL08"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6397564,
+          13.7690978
+        ]
+      },
+      "id": "node/8717933831"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8717933832",
+        "monorail": "yes",
+        "name": "ลาดพร้าว 101",
+        "name:en": "Lat Phrao 101",
+        "name:th": "ลาดพร้าว 101",
+        "operator": "Eastern Bangkok Monorail Company Limited",
+        "public_transport": "stop_position",
+        "railway": "stop",
+        "ref": "YL07"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6298034,
+          13.7746782
+        ]
+      },
+      "id": "node/8717933832"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8717933833",
+        "monorail": "yes",
+        "name": "ลาดพร้าว 83",
+        "name:en": "Lat Phrao 83",
+        "name:th": "ลาดพร้าว 83",
+        "operator": "Eastern Bangkok Monorail Company Limited",
+        "public_transport": "stop_position",
+        "railway": "stop",
+        "ref": "YL05"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6136046,
+          13.7837527
+        ]
+      },
+      "id": "node/8717933833"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8717933834",
+        "monorail": "yes",
+        "name": "ลาดพร้าว 71",
+        "name:en": "Lat Phrao 71",
+        "name:th": "ลาดพร้าว 71",
+        "operator": "Eastern Bangkok Monorail Company Limited",
+        "public_transport": "stop_position",
+        "railway": "stop",
+        "ref": "YL04"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6075898,
+          13.7871028
+        ]
+      },
+      "id": "node/8717933834"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8717933835",
+        "monorail": "yes",
+        "name": "ภาวนา",
+        "name:en": "Phawana",
+        "name:th": "ภาวนา",
+        "operator": "Eastern Bangkok Monorail Company Limited",
+        "public_transport": "stop_position",
+        "railway": "stop",
+        "ref": "YL02"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5842166,
+          13.800171
+        ]
+      },
+      "id": "node/8717933835"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8717933837",
+        "monorail": "yes",
+        "name": "ลาดพร้าว",
+        "name:en": "Lat Phrao",
+        "name:th": "ลาดพร้าว",
+        "name:zh": "叻抛",
+        "operator": "Eastern Bangkok Monorail Company Limited",
+        "public_transport": "stop_position",
+        "railway": "stop",
+        "ref": "YL01"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5748076,
+          13.8069911
+        ]
+      },
+      "id": "node/8717933837"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10830450760",
+        "monorail": "yes",
+        "name": "ศรีด่าน",
+        "name:en": "Si Dan",
+        "name:th": "ศรีด่าน",
+        "operator": "Eastern Bangkok Monorail Company Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "YL20",
+        "station": "monorail",
+        "wikidata": "Q119009914"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6301104,
+          13.6331023
+        ]
+      },
+      "id": "node/10830450760"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10830450761",
+        "monorail": "yes",
+        "name": "ศรีแบริ่ง",
+        "name:en": "Si Bearing",
+        "name:th": "ศรีแบริ่ง",
+        "operator": "Eastern Bangkok Monorail Company Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "YL19",
+        "station": "monorail",
+        "wikidata": "Q119009970"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6362735,
+          13.6434906
+        ]
+      },
+      "id": "node/10830450761"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10830450762",
+        "monorail": "yes",
+        "name": "ศรีลาซาล",
+        "name:en": "Si La Salle",
+        "name:th": "ศรีลาซาล",
+        "operator": "Eastern Bangkok Monorail Company Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "YL18",
+        "station": "monorail",
+        "wikidata": "Q119010023"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6421608,
+          13.6549747
+        ]
+      },
+      "id": "node/10830450762"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10830450763",
+        "monorail": "yes",
+        "name": "ศรีเอี่ยม",
+        "name:en": "Si Iam",
+        "name:th": "ศรีเอี่ยม",
+        "operator": "Eastern Bangkok Monorail Company Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "YL17",
+        "station": "monorail",
+        "wikidata": "Q119010057"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6450683,
+          13.6676858
+        ]
+      },
+      "id": "node/10830450763"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10867419320",
+        "monorail": "yes",
+        "name": "สวนหลวง ร.9",
+        "name:en": "Suan Luang Rama IX",
+        "name:th": "สวนหลวง ร.9",
+        "operator": "Eastern Bangkok Monorail Company Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "YL15",
+        "station": "monorail",
+        "wikidata": "Q119010410"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6471028,
+          13.6908637
+        ]
+      },
+      "id": "node/10867419320"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10867419321",
+        "monorail": "yes",
+        "name": "ศรีนครินทร์ 38",
+        "name:en": "Srinagarindra 38",
+        "name:th": "ศรีนครินทร์ 38",
+        "operator": "Eastern Bangkok Monorail Company Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "YL14",
+        "station": "monorail",
+        "wikidata": "Q119010493"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6464727,
+          13.7011219
+        ]
+      },
+      "id": "node/10867419321"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10867419322",
+        "monorail": "yes",
+        "name": "ศรีนุช",
+        "name:en": "Si Nut",
+        "name:th": "ศรีนุช",
+        "operator": "Eastern Bangkok Monorail Company Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "YL13",
+        "station": "monorail"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6441957,
+          13.7110971
+        ]
+      },
+      "id": "node/10867419322"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10867419323",
+        "monorail": "yes",
+        "name": "กลันตัน",
+        "name:en": "Kalantan",
+        "name:th": "กลันตัน",
+        "operator": "Eastern Bangkok Monorail Company Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "YL12",
+        "station": "monorail"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6417798,
+          13.7252705
+        ]
+      },
+      "id": "node/10867419323"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10867419324",
+        "monorail": "yes",
+        "name": "หัวหมาก",
+        "name:en": "Hua Mak",
+        "name:th": "หัวหมาก",
+        "operator": "Eastern Bangkok Monorail Company Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "YL11",
+        "station": "monorail"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6411384,
+          13.7361482
+        ]
+      },
+      "id": "node/10867419324"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10867419325",
+        "monorail": "yes",
+        "name": "ศรีกรีฑา",
+        "name:en": "Si Kritha",
+        "name:th": "ศรีกรีฑา",
+        "operator": "Eastern Bangkok Monorail Company Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "YL10",
+        "station": "monorail"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6447881,
+          13.7504111
+        ]
+      },
+      "id": "node/10867419325"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10867419326",
+        "monorail": "yes",
+        "name": "แยกลำสาลี",
+        "name:en": "Yaek Lam Sali",
+        "name:th": "แยกลำสาลี",
+        "operator": "Eastern Bangkok Monorail Company Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "YL09",
+        "station": "monorail"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6455722,
+          13.7618191
+        ]
+      },
+      "id": "node/10867419326"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10867419327",
+        "monorail": "yes",
+        "name": "บางกะปิ",
+        "name:en": "Bang Kapi",
+        "name:th": "บางกะปิ",
+        "operator": "Eastern Bangkok Monorail Company Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "YL08",
+        "station": "monorail"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6397685,
+          13.7690755
+        ]
+      },
+      "id": "node/10867419327"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10867419328",
+        "monorail": "yes",
+        "name": "ลาดพร้าว 101",
+        "name:en": "Lat Phrao 101",
+        "name:th": "ลาดพร้าว 101",
+        "network": "MRT",
+        "operator": "Eastern Bangkok Monorail Company Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "YL07",
+        "station": "monorail",
+        "wikidata": "Q119726019",
+        "wikipedia": "th:สถานีลาดพร้าว 101"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6298421,
+          13.7746334
+        ]
+      },
+      "id": "node/10867419328"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10867419329",
+        "monorail": "yes",
+        "name": "มหาดไทย",
+        "name:en": "Mahatthai",
+        "name:th": "มหาดไทย",
+        "operator": "Eastern Bangkok Monorail Company Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "YL06",
+        "station": "monorail"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6231602,
+          13.7783677
+        ]
+      },
+      "id": "node/10867419329"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10867419330",
+        "monorail": "yes",
+        "name": "ภาวนา",
+        "name:en": "Phawana",
+        "name:th": "ภาวนา",
+        "operator": "Eastern Bangkok Monorail Company Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "YL02",
+        "station": "monorail"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5841952,
+          13.8001638
+        ]
+      },
+      "id": "node/10867419330"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10867419331",
+        "monorail": "yes",
+        "name": "โชคชัย 4",
+        "name:en": "Chok Chai 4",
+        "name:th": "โชคชัย 4",
+        "operator": "Eastern Bangkok Monorail Company Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "YL03",
+        "station": "monorail"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5944302,
+          13.7944253
+        ]
+      },
+      "id": "node/10867419331"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10867419332",
+        "monorail": "yes",
+        "name": "ลาดพร้าว 71",
+        "name:en": "Lat Phrao 71",
+        "name:th": "ลาดพร้าว 71",
+        "operator": "Eastern Bangkok Monorail Company Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "YL04",
+        "station": "monorail"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6075731,
+          13.7870921
+        ]
+      },
+      "id": "node/10867419332"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10867419333",
+        "monorail": "yes",
+        "name": "ลาดพร้าว 83",
+        "name:en": "Lat Phrao 83",
+        "name:th": "ลาดพร้าว 83",
+        "operator": "Eastern Bangkok Monorail Company Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "YL05",
+        "station": "monorail",
+        "wikidata": "Q119723213",
+        "wikimedia_commons": "File:Lat Phrao 83 Station 04.jpg",
+        "wikipedia": "en:Lat Phrao 83 MRT station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6136576,
+          13.7837002
+        ]
+      },
+      "id": "node/10867419333"
+    }
+  ]
+}

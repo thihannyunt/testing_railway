@@ -1,0 +1,3029 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "1",
+        "name": "BTS บางหว้า;BTS Bang Wa",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.457835725915,
+          13.7207666163033
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "2",
+        "name": "BTS วุฒากาศ;BTS Wutthakat",
+        "zone_id": "2",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.469019827062,
+          13.7130277032437
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "3",
+        "name": "BTS ตลาดพลู;BTS Talat Phlu",
+        "zone_id": "3",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.476692708822,
+          13.7142171371741
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "4",
+        "name": "BTS โพธิ์นิมิตร;BTS Pho Nimit",
+        "zone_id": "4",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.485926208411,
+          13.7192289730484
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "5",
+        "name": "BTS วงเวียนใหญ่;BTS Wongwian Yai",
+        "zone_id": "5",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.495140317433,
+          13.7210877023755
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "6",
+        "name": "BTS กรุงธนบุรี;BTS Krung Thon Buri",
+        "zone_id": "6",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.502612931246,
+          13.7209017034416
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "7",
+        "name": "BTS สะพานตากสิน;BTS Saphan Taksin",
+        "zone_id": "7",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.514144643596,
+          13.718801931907
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "8",
+        "name": "BTS สุรศักดิ์;BTS Surasak",
+        "zone_id": "8",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.521415637593,
+          13.7191961633476
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "9",
+        "name": "BTS ช่องนนทรี;BTS Chong Nonsi",
+        "zone_id": "9",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.529414467059,
+          13.7237863385119
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "10",
+        "name": "BTS ศาลาแดง;BTS Sala Daeng",
+        "zone_id": "10",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.534344447748,
+          13.7285283333834
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "11",
+        "name": "BTS ราชดำริ;BTS Ratchadamri",
+        "zone_id": "11",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.539444268782,
+          13.7394539006543
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "12",
+        "name": "BTS สยาม;BTS Siam",
+        "zone_id": "12",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.534201905474,
+          13.7456080796602
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13",
+        "name": "BTS สนามกีฬาแห่งชาติ;BTS National Stadium",
+        "zone_id": "13",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5290856573,
+          13.7464979167838
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "14",
+        "name": "BTS สำโรง;BTS Samrong",
+        "zone_id": "14",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.595643525575,
+          13.6461752842925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "15",
+        "name": "BTS เเบริ่ง;BTS Bearing",
+        "zone_id": "15",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.601839133694,
+          13.6611638609262
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "16",
+        "name": "BTS บางนา;BTS Bang Na",
+        "zone_id": "16",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.604661750938,
+          13.6681177348609
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "17",
+        "name": "BTS อุดมสุข;BTS Udom Suk",
+        "zone_id": "17",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.609484986301,
+          13.6798711785479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "18",
+        "name": "BTS ปุณณวิถี;BTS Punnawithi",
+        "zone_id": "18",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.609033938892,
+          13.6893255112206
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "19",
+        "name": "BTS บางจาก;BTS Bang Chak",
+        "zone_id": "19",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.605373258666,
+          13.696783305691
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "20",
+        "name": "BTS อ่อนนุช;BTS On Nut",
+        "zone_id": "20",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.601030817187,
+          13.7056044412833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "21",
+        "name": "BTS พระโขนง;BTS Phra Khanong",
+        "zone_id": "21",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.59127215888,
+          13.7151641941423
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "22",
+        "name": "BTS เอกมัย;BTS Ekkamai",
+        "zone_id": "22",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.585071890832,
+          13.7195804699394
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "23",
+        "name": "BTS ทองหล่อ;BTS Thong Lo",
+        "zone_id": "23",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.578533667647,
+          13.7242396820983
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "24",
+        "name": "BTS พร้อมพงษ์;BTS Phrom Phong",
+        "zone_id": "24",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.569753329695,
+          13.7304165243648
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "25",
+        "name": "BTS อโศก;BTS Asok",
+        "zone_id": "25",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.560325947425,
+          13.7370603681344
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "26",
+        "name": "BTS นานา;BTS Nana",
+        "zone_id": "26",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.555442649952,
+          13.74052651263
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "27",
+        "name": "BTS เพลินจิต;BTS Phloen Chit",
+        "zone_id": "27",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.548805880517,
+          13.7430501206896
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "28",
+        "name": "BTS ชิดลม;BTS Chit Lom",
+        "zone_id": "28",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.54306079436,
+          13.7440715835727
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "30",
+        "name": "BTS ราชเทวี;BTS Ratchathewi",
+        "zone_id": "30",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.531541286508,
+          13.7518991074414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "32",
+        "name": "BTS พญาไท;BTS Phaya Thai",
+        "zone_id": "32",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.533815748425,
+          13.75691070497
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "33",
+        "name": "BTS อนุสาวรีย์ชัยสมรภูมิ;BTS Victory Monument",
+        "zone_id": "33",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.537092942026,
+          13.7627496518983
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "34",
+        "name": "BTS สนามเป้า;BTS Sanam Pao",
+        "zone_id": "34",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.542097035908,
+          13.7726245850989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "35",
+        "name": "BTS อารีย์;BTS Ari",
+        "zone_id": "35",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.544644473676,
+          13.7797241360743
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "36",
+        "name": "BTS สะพานควาย;BTS Saphan Khwai",
+        "zone_id": "36",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.549724832156,
+          13.7937560180832
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "37",
+        "name": "BTS หมอชิต;BTS Mo Chit",
+        "zone_id": "37",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.553728637426,
+          13.8023868778219
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "321",
+        "name": "ARL พญาไท;ARL Phaya Thai",
+        "zone_id": "321",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.534980895319,
+          13.7566412159498
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "322",
+        "name": "ARL ลาดกระบัง;ARL Lat Krabang",
+        "zone_id": "322",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.748424372131,
+          13.7276349032316
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "323",
+        "name": "ARL บ้านทับช้าง;ARL Ban Thap Chang",
+        "zone_id": "323",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.69075070334,
+          13.7327994207509
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "324",
+        "name": "ARL มักกะสัน;ARL Makkasan",
+        "zone_id": "324",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.561225192482,
+          13.7508331636789
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "325",
+        "name": "ARL หัวหมาก;ARL Hua Mak",
+        "zone_id": "325",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.645173085836,
+          13.7379889860306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "326",
+        "name": "ARL ท่าอากาศยานสุวรรณภูมิ;ARL Suvarnabhumi Airport",
+        "zone_id": "326",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.751265006988,
+          13.6941335033918
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "327",
+        "name": "ARL ราชปรารภ;ARL Ratchaprarop",
+        "zone_id": "327",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.542179116304,
+          13.7548837785456
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "328",
+        "name": "ARL รามคำแหง;ARL Ramkhamhaeng",
+        "zone_id": "328",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.600056034563,
+          13.7429420623064
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "329",
+        "name": "MRT สีลม;MRT Si Lom",
+        "zone_id": "329",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.537352212724,
+          13.7293640885006
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "330",
+        "name": "MRT บางพลู;MRT Bang Phlu",
+        "zone_id": "330",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.433784193423,
+          13.8758483522043
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "331",
+        "name": "MRT เตาปูน;MRT Tao Poon",
+        "zone_id": "331",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.530797840136,
+          13.806129949145
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "332",
+        "name": "MRT ไทรม้า;MRT Sai Ma",
+        "zone_id": "332",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.466682303236,
+          13.8704813895744
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "333",
+        "name": "MRT คลองเตย;MRT Khlong Toei",
+        "zone_id": "333",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.553985271143,
+          13.7222915465703
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "334",
+        "name": "MRT บางซื่อ;MRT BANG SUE",
+        "zone_id": "334",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.53913704799,
+          13.8029806332846
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "335",
+        "name": "MRT บางซ่อน;MRT Bang Son",
+        "zone_id": "335",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.532426642958,
+          13.8200542302093
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "336",
+        "name": "MRT ลุมพินี;MRT Lumphini",
+        "zone_id": "336",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.54649983836,
+          13.7254109310313
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "337",
+        "name": "MRT สามย่าน;MRT Sam Yan",
+        "zone_id": "337",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.529426530371,
+          13.7324977546353
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "338",
+        "name": "MRT บางกระสอ;MRT Bang Krasor",
+        "zone_id": "338",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.504658527287,
+          13.8616503104553
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "339",
+        "name": "MRT พหลโยธิน;MRT Phahon Yothin",
+        "zone_id": "339",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.560902431744,
+          13.813151740069
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "340",
+        "name": "MRT ลาดพร้าว;MRT Lat Phrao",
+        "zone_id": "340",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.572912282086,
+          13.806454064884
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "341",
+        "name": "MRT สุขุมวิท;MRT Sukhumvit",
+        "zone_id": "341",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.561469149884,
+          13.7376675857852
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "342",
+        "name": "MRT สุทธิสาร;MRT Sutthisan",
+        "zone_id": "342",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.574127630244,
+          13.7900713897682
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "343",
+        "name": "MRT หัวลำโพง;MRT Hua Lamphong",
+        "zone_id": "343",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.517111571313,
+          13.7376214122242
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "344",
+        "name": "MRT ห้วยขวาง;MRT Huai Khwang",
+        "zone_id": "344",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.573579285834,
+          13.7786724315067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "345",
+        "name": "MRT เพชรบุรี;MRT Phetchaburi",
+        "zone_id": "345",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.563489385077,
+          13.7493304108278
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "346",
+        "name": "MRT กำแพงเพชร;MRT Kamphaeng Phet",
+        "zone_id": "346",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.548171186956,
+          13.7977764277057
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "347",
+        "name": "MRT วงศ์สว่าง;MRT Wong Sawang",
+        "zone_id": "347",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.526499069823,
+          13.8298162742186
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "348",
+        "name": "MRT คลองบางไผ่;MRT Khlong Bang Phai",
+        "zone_id": "348",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.408265191652,
+          13.8924983842139
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "349",
+        "name": "MRT บางรักใหญ่;MRT Bang Rak Yai",
+        "zone_id": "349",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.444916678197,
+          13.87667938577
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "350",
+        "name": "MRT พระรามเก้า;MRT Phra Ram 9",
+        "zone_id": "350",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.565299565282,
+          13.7573462128561
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "351",
+        "name": "MRT รัชดาภิเษก;MRT Ratchadaphisek",
+        "zone_id": "351",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.574600911589,
+          13.7988524295785
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "352",
+        "name": "MRT สวนจตุจักร;MRT Chatuchak Park",
+        "zone_id": "352",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.553749757776,
+          13.8027657801233
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "353",
+        "name": "MRT ตลาดบางใหญ่;MRT Talad Bang Yai",
+        "zone_id": "353",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.409279309159,
+          13.8811525595145
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "354",
+        "name": "MRT แยกติวานนท์;MRT Yeak Tiwanon",
+        "zone_id": "354",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.514972523624,
+          13.8395433791412
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "355",
+        "name": "MRT สามแยกบางใหญ่;MRT Sam Yeak Bang Yai",
+        "zone_id": "355",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.419364017689,
+          13.874732269204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "356",
+        "name": "MRT กระทรวงสาธารณสุข;MRT Ministry of Public Health",
+        "zone_id": "356",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.51472396024,
+          13.8484820935087
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "357",
+        "name": "MRT บางรักน้อยท่าอิฐ;MRT Bang Rak Noi Tha It",
+        "zone_id": "357",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.455991722714,
+          13.8748948649589
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "358",
+        "name": "MRT สะพานพระนั่งเกล้า;MRT Phra Nang Klao Bridge",
+        "zone_id": "358",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.480239137295,
+          13.8703188084679
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "359",
+        "name": "MRT ศูนย์ราชการนนทบุรี;MRT Nonthaburi Civic Center",
+        "zone_id": "359",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.51299446229,
+          13.8601885458286
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "360",
+        "name": "MRT ศูนย์วัฒนธรรมแห่งประเทศไทย;MRT Thailand Cultural Centre",
+        "zone_id": "360",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.570442585359,
+          13.76635029582
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "361",
+        "name": "MRT ศูนย์การประชุมแห่งชาติสิริกิติ์;MRT Queen Sirikit National Convention Centre",
+        "zone_id": "361",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.55969748267,
+          13.7229408290885
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "362",
+        "name": "MRT แยกนนทบุรี 1;MRT Yeak Nonthaburi 1",
+        "zone_id": "362",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.494255937583,
+          13.8659547031225
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "5409",
+        "name": "SRT จตุจักร [สายสีแดงเข้ม);SRT Chatuchak (Dark Red Line)",
+        "zone_id": "5409",
+        "wheelchair_boarding": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.54946064949,
+          13.8262376132103
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "5410",
+        "name": "SRT วัดเสมียนนารี (สายสีแดงเข้ม);SRT Wat Samian Nari (Dark Red Line)",
+        "zone_id": "5410",
+        "wheelchair_boarding": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.557650774717,
+          13.8417116871433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "5411",
+        "name": "SRT บางเขน (สายสีแดงเข้ม);SRT Bang Khen (Dark Red Line)",
+        "zone_id": "5411",
+        "wheelchair_boarding": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.561745166779,
+          13.8494541975781
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "5412",
+        "name": "SRT ทุ่งสองห้อง (สายสีแดงเข้ม);SRT Thung Song Hong [Dark Red Line)",
+        "zone_id": "5412",
+        "wheelchair_boarding": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.567475706339,
+          13.8601026578644
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "5413",
+        "name": "SRT หลักสี่ (สายสีแดงเข้ม);SRT Lak Si (Dark Red Line)",
+        "zone_id": "5413",
+        "wheelchair_boarding": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.581841617823,
+          13.8863480240497
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "5415",
+        "name": "SRT ดอนเมือง (สายสีแดงเข้ม);SRT Don Mueang (Dark Red Line)",
+        "zone_id": "5415",
+        "wheelchair_boarding": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.597914755344,
+          13.9147773672768
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "5416",
+        "name": "SRT หลักหก (สายสีแดงเข้ม);SRT Lak Hok (Dark Red Line)",
+        "zone_id": "5416",
+        "wheelchair_boarding": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6053409,
+          13.9658334
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "5417",
+        "name": "SRT รังสิต (สายสีแดงเข้ม);SRT Rangsit (Dark Red Line)",
+        "zone_id": "5417",
+        "wheelchair_boarding": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.602196902037,
+          13.9905124207755
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13601",
+        "name": "BTS ปู่เจ้า;BTS Pu Chao",
+        "zone_id": "13601",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.592020601034,
+          13.6374556009276
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13602",
+        "name": "BTS ช้างเอราวัณ;BTS Chang Erawan",
+        "zone_id": "13602",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.590152442455,
+          13.6214427777687
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13603",
+        "name": "BTS โรงเรียนนายเรือ;BTS Royal Thai Naval Academy",
+        "zone_id": "13603",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.594851672649,
+          13.6085936774828
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13604",
+        "name": "BTS ปากน้ำ;BTS Pak Nam",
+        "zone_id": "13604",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.597099363804,
+          13.6020658900177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13605",
+        "name": "BTS ศรีนครินทร์;BTS Srinagarindra",
+        "zone_id": "13605",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.608929246664,
+          13.5921383028305
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13606",
+        "name": "BTS แพรกษา;BTS Phraek Sa",
+        "zone_id": "13606",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.607900619507,
+          13.5842804061102
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13607",
+        "name": "BTS สายลวด;BTS Sai Luat",
+        "zone_id": "13607",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.605435669422,
+          13.5777493415592
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13608",
+        "name": "BTS เคหะฯ;BTS Kheha",
+        "zone_id": "13608",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.607927441597,
+          13.5671649851318
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13612",
+        "name": "BTS ห้าแยกลาดพร้าว;BTS Ha Yeak Lat Phrao",
+        "zone_id": "13612",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.561961084604,
+          13.8164145649644
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13624",
+        "name": "MRT วัดมังกร;MRT wat Mangkon",
+        "zone_id": "13624",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.509686172009,
+          13.742316211089
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13625",
+        "name": "MRT สามยอด;MRT Sam Yot",
+        "zone_id": "13625",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.503168404102,
+          13.7469408000152
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13626",
+        "name": "MRT สนามไชย;MRT Sanam Chai",
+        "zone_id": "13626",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.494805276394,
+          13.7434625965732
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13627",
+        "name": "MRT อิสรภาพ;MRT Itsaraphap",
+        "zone_id": "13627",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.484595447779,
+          13.7392860788136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13628",
+        "name": "MRT ท่าพระ;MRT Tha Phra",
+        "zone_id": "13628",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.474235415459,
+          13.7293264901695
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13632",
+        "name": "MRT บางไผ่;MRT Bangphai",
+        "zone_id": "13632",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.465250015259,
+          13.7246077512336
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13633",
+        "name": "MRT บางหว้า;MRT Bangwa",
+        "zone_id": "13633",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.457212775946,
+          13.7201937814099
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13634",
+        "name": "MRT เพชรเกษม 48;MRT phetkasem 48",
+        "zone_id": "13634",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.445605516434,
+          13.7154396814978
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13635",
+        "name": "MRT ภาษีเจริญ;MRT Phasi Charoen",
+        "zone_id": "13635",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.434408634901,
+          13.7129342620702
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13636",
+        "name": "MRT บางแค;MRT Band Khae",
+        "zone_id": "13636",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.422374904156,
+          13.711871111894
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13637",
+        "name": "MRT หลักสอง;MRT lak Song",
+        "zone_id": "13637",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.409520417452,
+          13.7108509522363
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13638",
+        "name": "BTS พหลโยธิน 24;BTS Phahon Yothin 24",
+        "zone_id": "13638",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.566477924585,
+          13.8242438661522
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13639",
+        "name": "BTS รัชโยธิน;BTS Ratchayothin",
+        "zone_id": "13639",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.569770336151,
+          13.8298591309755
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13640",
+        "name": "BTS เสนานิคม;BTS Sena Nikhom",
+        "zone_id": "13640",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.57367965579,
+          13.8364925739988
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13641",
+        "name": "BTS มหาวิทยาลัยเกษตรศาสตร์;BTS Kasetsart University",
+        "zone_id": "13641",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.577142387629,
+          13.8424174564275
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13642",
+        "name": "MRT บางโพ;MRT Bang Pho",
+        "zone_id": "13642",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.521019846201,
+          13.8063644925221
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13643",
+        "name": "MRT บางอ้อ;MRT Bang O",
+        "zone_id": "13643",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.50973713398,
+          13.7988588882468
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13644",
+        "name": "MRT บางพลัด;MRT Bang Phlat",
+        "zone_id": "13644",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.504835397005,
+          13.7923376856694
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13645",
+        "name": "MRT สิรินธร;MRT Sirindhorn",
+        "zone_id": "13645",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.492985397577,
+          13.7836177182867
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13646",
+        "name": "MRT บางยี่ขัน;MRT Bang Yi Khan",
+        "zone_id": "13646",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.485373288393,
+          13.7774112997017
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13647",
+        "name": "MRT บางขุนนนท์;MRT Bang Khun Non",
+        "zone_id": "13647",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.473362356424,
+          13.7631157211736
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13648",
+        "name": "MRT ไฟฉาย;MRT Fai Chai",
+        "zone_id": "13648",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.469494611025,
+          13.7552166321911
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13649",
+        "name": "MRT จรัญฯ 13;MRT Charan 13",
+        "zone_id": "13649",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.470866560936,
+          13.7400677159969
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13828",
+        "name": "BTS กรมป่าไม้;BTS Royal Forest Department",
+        "zone_id": "13828",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.581830888987,
+          13.8503188009662
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13829",
+        "name": "BTS บางบัว;BTS Bang Bau",
+        "zone_id": "13829",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.585167557001,
+          13.8559959360672
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13830",
+        "name": "BTS กรมทหารราบที่ 11;BTS 11th Infantry Regiment",
+        "zone_id": "13830",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.591846257448,
+          13.8673445819128
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13831",
+        "name": "BTS วัดพระศรีมหาธาตุ;BTS Wat Phrasri Mahathat",
+        "zone_id": "13831",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.596722513437,
+          13.8755367198146
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13834",
+        "name": "BTS กรุงธนบุรี [สายสีทอง];BTS Khrung Thon Buri",
+        "zone_id": "13834",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.503687411547,
+          13.7210992512925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13835",
+        "name": "BTS เจริญนคร;BTS Charoen Nakhon",
+        "zone_id": "13835",
+        "wheelchair_boarding": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.509035736322,
+          13.7264642515125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13836",
+        "name": "BTS คลองสาน;BTS Khlong San",
+        "zone_id": "13836",
+        "wheelchair_boarding": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.50769329071,
+          13.7303387528304
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13837",
+        "name": "BTS พหลโยธิน 59;BTS Phahonyothin 59",
+        "zone_id": "13837",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.600795447826,
+          13.8824813221372
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13838",
+        "name": "BTS สายหยุด;BTS Sai Yud",
+        "zone_id": "13838",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.604297071695,
+          13.8884518994054
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13839",
+        "name": "BTS สะพานใหม่;BTS Saphan Mai",
+        "zone_id": "13839",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.609137117863,
+          13.8965873118961
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13840",
+        "name": "BTS โรงพยาบาลภูมิพลอดุลยเดช;BTS Bhumibol Adulyadej Hospital",
+        "zone_id": "13840",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.617430508137,
+          13.9107406080493
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13841",
+        "name": "BTS พิพิธภัณฑ์กองทัพอากาศ;BTS Royal Thai Air Force Museum",
+        "zone_id": "13841",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.62169522047,
+          13.9179093544337
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13842",
+        "name": "BTS แยก คปอ.;BTS Yaek Kor Por Aor",
+        "zone_id": "13842",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.625812411308,
+          13.9249359941823
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13843",
+        "name": "BTS คูคต;BTS Khu Khot",
+        "zone_id": "13843",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.646563321352,
+          13.9323359941966
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13844",
+        "name": "BTS เซนต์หลุยส์;BTS Saint Louis",
+        "zone_id": "13844",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.526644438505,
+          13.7207409722603
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13845",
+        "name": "SRT การเคหะ [สายสีแดงเข้ม];SRT Kan Kheha [Dark Red Line]",
+        "zone_id": "13845",
+        "wheelchair_boarding": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.588769763708,
+          13.8984463482845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13846",
+        "name": "SRT สถานีกลางกรุงเทพอภิวัฒน์ [สายสีแดง];SRT Krung Thep Aphiwat Central Terminal Station [Red Line]",
+        "zone_id": "13846",
+        "wheelchair_boarding": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.541766732931,
+          13.8046961672143
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13847",
+        "name": "SRT ตลิ่งชัน [สายสีแดงอ่อน];SRT Taling Chan [Light Red Line]",
+        "zone_id": "13847",
+        "wheelchair_boarding": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.440084189177,
+          13.789244381266
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13848",
+        "name": "SRT บางบำหรุ [สายสีแดงอ่อน];SRT Bang Bamru [Light Red Line]",
+        "zone_id": "13848",
+        "wheelchair_boarding": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.477441996336,
+          13.7921826958138
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "13849",
+        "name": "SRT บางซ่อน [สายสีแดงอ่อน];SRT Bang Son [Light Red Line]",
+        "zone_id": "13849",
+        "wheelchair_boarding": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.534240454435,
+          13.8221159683554
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "PK01",
+        "name": "Nonthaburi Civic Center",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5181108,
+          13.8597109
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "PK02",
+        "name": "Khae Rai",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5206477,
+          13.8626495
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "PK03",
+        "name": "Sanambin Nam",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5163141,
+          13.8741178
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "PK04",
+        "name": "Samakkhi",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5105688,
+          13.8892681
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "PK05",
+        "name": "Royal Irrigation Department",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5070836,
+          13.8985512
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "PK06",
+        "name": "Yaek Pak Kret",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5053975,
+          13.9061733
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "PK07",
+        "name": "Pak Kret Bypass",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5155676,
+          13.9064861
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "PK08",
+        "name": "Chaeng Watthana-Pak Kret 28",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5292636,
+          13.9041483
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "PK09",
+        "name": "Si Rat",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.540008,
+          13.9005728
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "PK10",
+        "name": "Muang Thong Thani",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5484568,
+          13.8974554
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "PK11",
+        "name": "Chaeng Watthana 14",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5601463,
+          13.8932931
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "PK12",
+        "name": "Government Complex",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5673474,
+          13.890759
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "PK13",
+        "name": "National Telecom",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5757118,
+          13.8875699
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "PK14",
+        "name": "Lak Si",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5826834,
+          13.8840643
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "PK15",
+        "name": "Rajabhat Phranakhon",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5892891,
+          13.8799336
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "PK16",
+        "name": "Wat Phra Sri Mahathat",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5971838,
+          13.874391
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "PK17",
+        "name": "Ram Inthra 3",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6026122,
+          13.8709465
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "PK18",
+        "name": "Lat Pla Khao",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.617815,
+          13.8627961
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "PK19",
+        "name": "Ram Inthra Kor Mor 4",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6261248,
+          13.8583017
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "PK20",
+        "name": "Maiyalap",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6322198,
+          13.8550078
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "PK21",
+        "name": "Vacharaphol",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6428739,
+          13.8492566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "PK22",
+        "name": "Ram Inthra Kor Mor 6",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6502393,
+          13.8452548
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "PK23",
+        "name": "Khu Bon",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6587836,
+          13.8406167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "PK24",
+        "name": "Ram Inthra Kor Mor 9",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6675686,
+          13.8337765
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "PK25",
+        "name": "Outer Ring Road-Ram Inthra",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6772022,
+          13.8244469
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "PK26",
+        "name": "Nopparat",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.685646,
+          13.8165255
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "PK27",
+        "name": "Bang Chan",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.7029326,
+          13.8127126
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "PK28",
+        "name": "Setthabutbamphen",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.7126287,
+          13.8126858
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "PK29",
+        "name": "Min Buri Market",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.7258358,
+          13.8125026
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "PK30",
+        "name": "Min Buri",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.7326825,
+          13.8084076
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "YL01",
+        "name": "Lat Phrao",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5748076,
+          13.8069911
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "YL02",
+        "name": "Phawana",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5842166,
+          13.800171
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "YL03",
+        "name": "Chok Chai 4",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5944651,
+          13.7944307
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "YL04",
+        "name": "Lat Phrao 71",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6075898,
+          13.7871028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "YL05",
+        "name": "Lat Phrao 83",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6136046,
+          13.7837527
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "YL06",
+        "name": "Mahatthai",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6231873,
+          13.7783773
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "YL07",
+        "name": "Lat Phrao 101",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6298034,
+          13.7746782
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "YL08",
+        "name": "Bang Kapi",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6397564,
+          13.7690978
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "YL09",
+        "name": "Yaek Lam Sali",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6455516,
+          13.7618442
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "YL10",
+        "name": "Si Kritha",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6448116,
+          13.7504328
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "YL11",
+        "name": "Hua Mak",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6411384,
+          13.7361482
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "YL12",
+        "name": "Kalantan",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6417964,
+          13.7253425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "YL13",
+        "name": "Si Nut",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6441576,
+          13.7111444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "YL14",
+        "name": "Srinagarindra 38",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6464837,
+          13.7011148
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "YL15",
+        "name": "Suan Luang Rama IX",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6471028,
+          13.6908637
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "YL17",
+        "name": "Si Iam",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6450811,
+          13.6676635
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "YL18",
+        "name": "Si La Salle",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6421358,
+          13.6549576
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "YL19",
+        "name": "Si Bearing",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6362413,
+          13.6434708
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "YL20",
+        "name": "Si Dan",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6301044,
+          13.6331246
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "YL21",
+        "name": "Si Thepha",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.622682,
+          13.6298789
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "YL22",
+        "name": "Thipphawan",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6099158,
+          13.636736
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "stop_id": "YL23",
+        "name": "Samrong",
+        "zone_id": "1",
+        "wheelchair_boarding": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5966162,
+          13.6450441
+        ]
+      }
+    }
+  ]
+}

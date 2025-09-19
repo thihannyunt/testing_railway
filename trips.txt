@@ -1,0 +1,41 @@
+route_id,service_id,trip_id,trip_headsign,direction_id,shape_id,wheelchair_accessible
+2,1,5,บางหว้า;Bang Wa,0,3,1
+2,1,6,สนามกีฬาแห่งชาติ;National Stadium,1,2,1
+2,2,7,บางหว้า;Bang Wa,0,3,1
+2,2,8,สนามกีฬาแห่งชาติ;National Stadium,1,2,1
+5,1,238,พญาไท;Phaya Thai,1,220,1
+5,1,239,สุวรรณภูมิ;Suvarnabhumi Airport,0,221,1
+5,2,240,พญาไท;Phaya Thai,1,220,1
+5,2,241,สุวรรณภูมิ;Suvarnabhumi Airport,0,221,1
+4,1,242,เตาปูน;Tao Poon,1,222,1
+4,1,243,คลองบางไผ่;Khlong Bang Phai,0,223,1
+4,2,244,เตาปูน;Tao Poon,1,222,1
+4,2,245,คลองบางไผ่;Khlong Bang Phai,0,223,1
+3,1,257,เตาปูน;Tao Poon,1,227,1
+3,1,261,หลักสอง;Luk Song,0,226,1
+3,2,262,หลักสอง;Luk Song,0,226,1
+3,2,263,เตาปูน;Tao Poon,1,227,1
+3,3,5272,MRT ท่าพระ;MRT Tha Phra,0,1822,1
+3,3,5273,MRT เตาปูน;MRT Tao Poon,1,1823,1
+1,1,5274,BTS หมอชิต;BTS Mo Chit,1,1824,1
+1,1,5275,BTS คูคต;BTS Khu khot,0,1825,1
+1,1,5276,BTS เคหะฯ;BTS Kheha,0,1826,1
+1,1,5277,BTS คูคต;BTS Khu Khot,1,1827,1
+1,2,5278,BTS เคหะฯ;BTS kheha,0,1828,1
+1,2,5279,BTS คูคต;BTS Khu Khot,1,1829,1
+1,1,5280,BTS สำโรง;ฺBTS Samrong,0,1830,1
+1,1,5281,BTS หมอชิต;BTS Mo Chit,1,1831,1
+1,1,5282,BTS เคหะฯ;BTS Kheha,0,1832,1
+1,1,5283,BTS สำโรง;BTS Samsong,1,1833,1
+3,1,5284,บางหว้า;Band Wa,1,1834,1
+3,1,5285,เตาปูน;Toa Poon,1,1835,1
+3,1,5286,บางหว้า;ฺBang Wa,0,1836,1
+3,1,5287,หลักสอง;Luk Song,0,1837,1
+2025,1,5321,คลองสาน;Khlong San,1,1871,1
+2025,1,5322,กรุงธนบุรี [สายสีทอง];Krung ThonBuri [Gold Line],0,1872,1
+2025,2,5323,คลองสาน;Khlong San,1,1873,1
+2025,2,5324,กรุงธนบุรี [สายสีทอง];Krung Thon Buri [Gold Line],0,1874,1
+2026,3,5325,รังสิต;Rangsit,0,1875,2
+2026,3,5326,สถานีกลางกรุงเทพอภิวัฒน์;Krung Thep Aphiwat Central Terminal Station,1,1876,2
+2027,3,5327,ตลิ่งชัน;Taling Chan,0,1877,2
+2027,3,5328,สถานีกลางกรุงเทพอภิวัฒน์;Krung Thep Aphiwat Central Terminal Station,1,1878,2

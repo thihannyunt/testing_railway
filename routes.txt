@@ -1,0 +1,9 @@
+route_id,agency_id,route_short_name,route_long_name,route_desc,route_type,route_color
+1,BTSC,Sukhumvit,สายสขุมวิท (สายสีเขียวอ่อน);Sukhumvit (Light green Line),รถไฟฟ้าบีทีเอส สุขุมวิท (สีเขียวอ่อน);Bangkok mass Transit System light green Line,0,65B724
+2,BTSC,Silom,สายสีลม (สายสีเขียวแก่);Silom (Dark green Line),รถไฟฟ้าบีทีเอส สายสีลม (สีเขียวแก่);Bangkok mass Transit System Dark green Line,0,246B5B
+3,BEM,Blue,สายเฉลิมรัชมงคล (สีน้ำเงิน);Blue Line,รถไฟฟ้ามหานคร สายเฉลิมรัชมงคล (สีน้ำเงิน);Mass Rapid Transit Blue line,1,1964B7
+4,BEM,Purple,สายฉลองรัชธรรม (สีม่วง);Purple Line,รถไฟฟ้ามหานคร สายฉลองรัชธรรม (สีม่วง);Mass Rapid Transit Purple line,1,660066
+5,SRTET,ARL,รถไฟฟ้าเชื่อมต่อท่าอากาศยาน;Airport Rail Link,รถไฟฟ้าเชื่อมต่อท่าอากาศยาน รถไฟฟ้าเชื่อมต่อท่าอากาศยาน;Airport Rail Link Airport Rail Link,2,E32020
+2025,BTSC,Gold,สายสีทอง [สีทอง];Gold Line,รถไฟฟ้าบีทีเอส สายสีทอง [สีทอง];Bangkok mass Transit System Gold Line,0,A3862A
+2026,SRTET,Red,สายสีแดงเข้ม;Dark Red Line,รถไฟฟ้าชานเมือง สายสีแดงเข้ม;State Railway of Thailand Red Line,0,e10506
+2027,SRTET,Red,สายสีแดงอ่อน;Light Red Line,รถไฟฟ้าชานเมือง สายสีแดงอ่อน;State Railway of Thailand Red Line,0,fd5353
